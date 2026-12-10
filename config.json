@@ -14,19 +14,19 @@
     "plw"
   ],
   "weights": {
-    "frequency": 0.42,
+    "frequency": 0.3,
     "recency": 0.24,
-    "omission": 0.2,
-    "transition": 0.14
+    "omission": 0.18,
+    "transition": 0.28
   },
   "model_weights": {
-    "legacy": 0.2474,
-    "markov": 0.2225,
-    "bayes": 0.26,
-    "shape": 0.2701
+    "legacy": 0.2388,
+    "markov": 0.23,
+    "bayes": 0.2574,
+    "shape": 0.2738
   },
   "signal_weight": 0.18,
-  "expert_signal_weight": 0.1426,
+  "expert_signal_weight": 0.1434,
   "expert_sources": {
     "fc3d": [
       {
