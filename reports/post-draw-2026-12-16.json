@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-16",
+  "created_at": "2026-12-16T22:10:04",
+  "results": {
+    "fc3d": {
+      "name": "中国福利彩票 3D",
+      "source": "https://touch.17500.cn/award/history/lotid/3d.html",
+      "latest_issue": "2026335",
+      "latest_date": "2026-12-15",
+      "latest_number": "955",
+      "evaluation": {
+        "actual": "955",
+        "best_position_hits": 1,
+        "exact_rank": null
+      },
+      "model_evaluation": {
+        "legacy": {
+          "top3": [
+            "382",
+            "823",
+            "922"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "markov": {
+          "top3": [
+            "322",
+            "822",
+            "382"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "bayes": {
+          "top3": [
+            "163",
+            "183",
+            "863"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "shape": {
+          "top3": [
+            "823",
+            "382",
+            "183"
+          ],
+          "best_position_hits_top10": 0,
+          "exact_rank_top10": null
+        }
+      },
+      "expert_evaluation": {},
+      "next_weights": {
+        "frequency": 0.42,
+        "recency": 0.24,
+        "omission": 0.2,
+        "transition": 0.14
+      }
+    },
+    "pls": {
+      "name": "中国体育彩票 排列三",
+      "source": "https://touch.17500.cn/award/history/lotid/pl3.html",
+      "latest_issue": "2026335",
+      "latest_date": "2026-12-15",
+      "latest_number": "509",
+      "evaluation": {
+        "actual": "509",
+        "best_position_hits": 1,
+        "exact_rank": null
+      },
+      "model_evaluation": {
+        "legacy": {
+          "top3": [
+            "276",
+            "076",
+            "166"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "markov": {
+          "top3": [
+            "166",
+            "266",
+            "176"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "bayes": {
+          "top3": [
+            "272",
+            "572",
+            "972"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "shape": {
+          "top3": [
+            "163",
+            "162",
+            "263"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        }
+      },
+      "expert_evaluation": {},
+      "next_weights": {
+        "frequency": 0.3,
+        "recency": 0.24,
+        "omission": 0.32,
+        "transition": 0.14
+      }
+    },
+    "plw": {
+      "name": "中国体育彩票 排列五",
+      "source": "https://touch.17500.cn/award/history/lotid/pl5.html",
+      "latest_issue": "2026335",
+      "latest_date": "2026-12-15",
+      "latest_number": "50908",
+      "evaluation": {
+        "actual": "50908",
+        "best_position_hits": 1,
+        "exact_rank": null
+      },
+      "model_evaluation": {
+        "legacy": {
+          "top3": [
+            "26671",
+            "27661",
+            "56641"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "markov": {
+          "top3": [
+            "16661",
+            "27661",
+            "56261"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "bayes": {
+          "top3": [
+            "27247",
+            "25249",
+            "57241"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        },
+        "shape": {
+          "top3": [
+            "95241",
+            "25249",
+            "27229"
+          ],
+          "best_position_hits_top10": 1,
+          "exact_rank_top10": null
+        }
+      },
+      "expert_evaluation": {
+        "banker_hits": [],
+        "hot_hits": [],
+        "kill_misses_expected": [],
+        "actual": "50908",
+        "source_names": [
+          "17500 排列五专家杀码"
+        ]
+      },
+      "next_weights": {
+        "frequency": 0.3,
+        "recency": 0.24,
+        "omission": 0.32,
+        "transition": 0.14
+      }
+    }
+  },
+  "iteration_update": {
+    "model_weights_before": {
+      "legacy": 0.2388,
+      "markov": 0.23,
+      "bayes": 0.2574,
+      "shape": 0.2738
+    },
+    "model_weights_after": {
+      "legacy": 0.2418,
+      "markov": 0.2337,
+      "bayes": 0.2589,
+      "shape": 0.2655
+    },
+    "expert_signal_weight_before": 0.1434,
+    "expert_signal_weight_after": 0.1434
+  }
+}
