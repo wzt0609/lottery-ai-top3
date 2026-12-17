@@ -1,90 +1,108 @@
 {
-  "date": "2026-12-16",
-  "created_at": "2026-12-16T22:10:04",
+  "date": "2026-12-17",
+  "created_at": "2026-12-17T23:43:44",
   "results": {
     "fc3d": {
       "name": "中国福利彩票 3D",
       "source": "https://touch.17500.cn/award/history/lotid/3d.html",
-      "latest_issue": "2026335",
-      "latest_date": "2026-12-15",
-      "latest_number": "955",
+      "latest_issue": "2026336",
+      "latest_date": "2026-12-16",
+      "latest_number": "017",
       "evaluation": {
-        "actual": "955",
+        "actual": "017",
         "best_position_hits": 1,
         "exact_rank": null
       },
       "model_evaluation": {
         "legacy": {
           "top3": [
-            "382",
-            "823",
-            "922"
+            "932",
+            "832",
+            "942"
           ],
-          "best_position_hits_top10": 1,
+          "best_position_hits_top10": 0,
           "exact_rank_top10": null
         },
         "markov": {
           "top3": [
-            "322",
-            "822",
-            "382"
+            "910",
+            "940",
+            "930"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
         },
         "bayes": {
           "top3": [
-            "163",
-            "183",
+            "143",
+            "843",
             "863"
           ],
-          "best_position_hits_top10": 1,
+          "best_position_hits_top10": 0,
           "exact_rank_top10": null
         },
         "shape": {
           "top3": [
             "823",
-            "382",
-            "183"
+            "832",
+            "863"
           ],
-          "best_position_hits_top10": 0,
+          "best_position_hits_top10": 1,
           "exact_rank_top10": null
         }
       },
-      "expert_evaluation": {},
+      "expert_evaluation": {
+        "banker_hits": [
+          0,
+          1
+        ],
+        "hot_hits": [
+          1,
+          7
+        ],
+        "kill_misses_expected": [
+          0,
+          1
+        ],
+        "actual": "017",
+        "source_names": [
+          "17500 钱王点评",
+          "17500 孟庆会一语定胆"
+        ]
+      },
       "next_weights": {
-        "frequency": 0.42,
+        "frequency": 0.3,
         "recency": 0.24,
-        "omission": 0.2,
+        "omission": 0.32,
         "transition": 0.14
       }
     },
     "pls": {
       "name": "中国体育彩票 排列三",
       "source": "https://touch.17500.cn/award/history/lotid/pl3.html",
-      "latest_issue": "2026335",
-      "latest_date": "2026-12-15",
-      "latest_number": "509",
+      "latest_issue": "2026336",
+      "latest_date": "2026-12-16",
+      "latest_number": "820",
       "evaluation": {
-        "actual": "509",
+        "actual": "820",
         "best_position_hits": 1,
         "exact_rank": null
       },
       "model_evaluation": {
         "legacy": {
           "top3": [
-            "276",
-            "076",
-            "166"
+            "273",
+            "263",
+            "073"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
         },
         "markov": {
           "top3": [
-            "166",
-            "266",
-            "176"
+            "713",
+            "913",
+            "813"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
@@ -92,17 +110,17 @@
         "bayes": {
           "top3": [
             "272",
-            "572",
-            "972"
+            "972",
+            "273"
           ],
-          "best_position_hits_top10": 1,
+          "best_position_hits_top10": 0,
           "exact_rank_top10": null
         },
         "shape": {
           "top3": [
-            "163",
-            "162",
-            "263"
+            "316",
+            "943",
+            "493"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
@@ -119,47 +137,47 @@
     "plw": {
       "name": "中国体育彩票 排列五",
       "source": "https://touch.17500.cn/award/history/lotid/pl5.html",
-      "latest_issue": "2026335",
-      "latest_date": "2026-12-15",
-      "latest_number": "50908",
+      "latest_issue": "2026336",
+      "latest_date": "2026-12-16",
+      "latest_number": "82071",
       "evaluation": {
-        "actual": "50908",
-        "best_position_hits": 1,
+        "actual": "82071",
+        "best_position_hits": 2,
         "exact_rank": null
       },
       "model_evaluation": {
         "legacy": {
           "top3": [
-            "26671",
-            "27661",
-            "56641"
+            "97243",
+            "91343",
+            "91263"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
         },
         "markov": {
           "top3": [
-            "16661",
-            "27661",
-            "56261"
+            "91473",
+            "81363",
+            "91343"
           ],
-          "best_position_hits_top10": 1,
+          "best_position_hits_top10": 2,
           "exact_rank_top10": null
         },
         "bayes": {
           "top3": [
-            "27247",
-            "25249",
-            "57241"
+            "27249",
+            "51249",
+            "97243"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
         },
         "shape": {
           "top3": [
-            "95241",
-            "25249",
-            "27229"
+            "91263",
+            "91740",
+            "91360"
           ],
           "best_position_hits_top10": 1,
           "exact_rank_top10": null
@@ -169,7 +187,7 @@
         "banker_hits": [],
         "hot_hits": [],
         "kill_misses_expected": [],
-        "actual": "50908",
+        "actual": "82071",
         "source_names": [
           "17500 排列五专家杀码"
         ]
@@ -177,25 +195,25 @@
       "next_weights": {
         "frequency": 0.3,
         "recency": 0.24,
-        "omission": 0.32,
-        "transition": 0.14
+        "omission": 0.18,
+        "transition": 0.28
       }
     }
   },
   "iteration_update": {
     "model_weights_before": {
-      "legacy": 0.2388,
-      "markov": 0.23,
-      "bayes": 0.2574,
-      "shape": 0.2738
-    },
-    "model_weights_after": {
       "legacy": 0.2418,
       "markov": 0.2337,
       "bayes": 0.2589,
       "shape": 0.2655
     },
+    "model_weights_after": {
+      "legacy": 0.2384,
+      "markov": 0.2469,
+      "bayes": 0.2446,
+      "shape": 0.2702
+    },
     "expert_signal_weight_before": 0.1434,
-    "expert_signal_weight_after": 0.1434
+    "expert_signal_weight_after": 0.1454
   }
 }
