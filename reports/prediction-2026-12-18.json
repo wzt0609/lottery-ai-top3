@@ -1,0 +1,1141 @@
+{
+  "date": "2026-12-18",
+  "created_at": "2026-12-18T03:59:26",
+  "lotteries": {
+    "fc3d": {
+      "name": "中国福利彩票 3D",
+      "source": "https://touch.17500.cn/award/history/lotid/3d.html",
+      "history_count": 220,
+      "latest_issue": "2026337",
+      "latest_date": "2026-12-17",
+      "latest_number": "366",
+      "weights": {
+        "frequency": 0.3,
+        "recency": 0.24,
+        "omission": 0.32,
+        "transition": 0.14
+      },
+      "model_weights": {
+        "legacy": 0.161,
+        "markov": 0.2158,
+        "bayes": 0.2176,
+        "shape": 0.4056
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 13.67,
+        "sum_last": 15,
+        "span_avg": 4.83,
+        "span_last": 3,
+        "most_common_odd_count": 1,
+        "most_common_big_count": 2,
+        "hot_sum_tails": [
+          [
+            7,
+            6
+          ],
+          [
+            0,
+            5
+          ],
+          [
+            9,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "337",
+        "draw_number": "337",
+        "machine_number": "571",
+        "test_number": "551",
+        "focus_number": "346"
+      },
+      "expert_signals": {
+        "source_names": [
+          "17500 钱王点评",
+          "17500 孟庆会一语定胆"
+        ],
+        "source_urls": [
+          "https://www.17500.cn/search/457.html",
+          "https://www.17500.cn/search/921.html"
+        ],
+        "banker_digits": [
+          0,
+          1,
+          2,
+          3,
+          6
+        ],
+        "hot_digits": [
+          1,
+          3,
+          7
+        ],
+        "kill_digits": [
+          0,
+          1,
+          2,
+          6
+        ],
+        "sum_ranges": [
+          [
+            12,
+            26
+          ]
+        ],
+        "span_values": [
+          0,
+          1,
+          2,
+          3,
+          5,
+          6,
+          7
+        ],
+        "snippets": [
+          "字谜 学习彩票 彩皇网 足球 福彩3D 双色球 快乐8 七乐彩 排列3 排列5 大乐透 7星彩 全国彩票 六省联销 福彩15选5 东方6+1 上海 上海15选5 上",
+          "字谜] 福彩3D第2026337期黑胆王中奖迷 黑胆王中奖迷 337期福彩3d黑胆王中奖迷：节凌云汉玉为骨 336期福彩3d黑胆王中奖迷：叶舒春翠玉为衣 开：0 1",
+          "和值：8 335期福 ... 2026-12-16 22:13 [3D字谜] 福彩3D第2026336期黑胆王中奖迷 黑胆王中奖迷 336期福彩3d黑胆王中奖迷：叶",
+          "字谜_乐彩网 [登录/注册] 手机乐彩网 扫码|点击 访问手机乐彩网 乐彩网APP 扫码下载乐彩网安卓APP 下载 查看 网站地图 联系客服 在线客服 400801",
+          "字谜 学习彩票 彩皇网 足球 福彩3D 双色球 快乐8 七乐彩 排列3 排列5 大乐透 7星彩 全国彩票 六省联销 福彩15选5 东方6+1 上海 上海15选5 上"
+        ],
+        "weight": 0.1454
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "823",
+          "score": -5.186329,
+          "sum": 13,
+          "span": 6,
+          "models": {
+            "legacy": -6.662,
+            "markov": -5.8341,
+            "bayes": -5.953,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 2,
+          "number": "140",
+          "score": -5.854692,
+          "sum": 5,
+          "span": 4,
+          "models": {
+            "legacy": -10.1368,
+            "markov": -5.4386,
+            "bayes": -6.2129,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 3,
+          "number": "163",
+          "score": -5.566035,
+          "sum": 10,
+          "span": 5,
+          "models": {
+            "legacy": -8.4306,
+            "markov": -6.2918,
+            "bayes": -5.6458,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 4,
+          "number": "843",
+          "score": -5.332954,
+          "sum": 15,
+          "span": 5,
+          "models": {
+            "legacy": -6.8816,
+            "markov": -5.8341,
+            "bayes": -5.8315,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 5,
+          "number": "845",
+          "score": -5.397906,
+          "sum": 17,
+          "span": 4,
+          "models": {
+            "legacy": -7.5424,
+            "markov": -5.8341,
+            "bayes": -6.2739,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 6,
+          "number": "863",
+          "score": -5.425397,
+          "sum": 17,
+          "span": 5,
+          "models": {
+            "legacy": -7.3734,
+            "markov": -6.5495,
+            "bayes": -5.8157,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 7,
+          "number": "923",
+          "score": -5.446304,
+          "sum": 14,
+          "span": 7,
+          "models": {
+            "legacy": -7.0553,
+            "markov": -6.0086,
+            "bayes": -6.0508,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 8,
+          "number": "943",
+          "score": -5.464608,
+          "sum": 16,
+          "span": 6,
+          "models": {
+            "legacy": -7.3332,
+            "markov": -6.0086,
+            "bayes": -5.9293,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 9,
+          "number": "283",
+          "score": -5.477233,
+          "sum": 13,
+          "span": 6,
+          "models": {
+            "legacy": -6.336,
+            "markov": -7.1113,
+            "bayes": -6.2644,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 10,
+          "number": "853",
+          "score": -5.482508,
+          "sum": 16,
+          "span": 5,
+          "models": {
+            "legacy": -6.9516,
+            "markov": -6.1384,
+            "bayes": -6.1652,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 11,
+          "number": "183",
+          "score": -5.487703,
+          "sum": 12,
+          "span": 7,
+          "models": {
+            "legacy": -7.3504,
+            "markov": -7.0021,
+            "bayes": -5.6703,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 12,
+          "number": "840",
+          "score": -5.50133,
+          "sum": 12,
+          "span": 8,
+          "models": {
+            "legacy": -7.8306,
+            "markov": -5.6963,
+            "bayes": -6.3829,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 13,
+          "number": "293",
+          "score": -5.50919,
+          "sum": 14,
+          "span": 7,
+          "models": {
+            "legacy": -6.2885,
+            "markov": -5.9898,
+            "bayes": -6.9257,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 14,
+          "number": "841",
+          "score": -5.534413,
+          "sum": 13,
+          "span": 7,
+          "models": {
+            "legacy": -7.3772,
+            "markov": -6.4192,
+            "bayes": -6.4431,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 15,
+          "number": "145",
+          "score": -5.550303,
+          "sum": 10,
+          "span": 4,
+          "models": {
+            "legacy": -8.6727,
+            "markov": -5.5763,
+            "bayes": -6.1039,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 16,
+          "number": "126",
+          "score": -5.551111,
+          "sum": 9,
+          "span": 5,
+          "models": {
+            "legacy": -8.3724,
+            "markov": -5.9263,
+            "bayes": -5.9827,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 17,
+          "number": "820",
+          "score": -5.566994,
+          "sum": 10,
+          "span": 8,
+          "models": {
+            "legacy": -8.0742,
+            "markov": -5.6963,
+            "bayes": -6.5044,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 18,
+          "number": "243",
+          "score": -5.602412,
+          "sum": 9,
+          "span": 2,
+          "models": {
+            "legacy": -8.1811,
+            "markov": -5.6855,
+            "bayes": -6.2556,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 19,
+          "number": "825",
+          "score": -5.607226,
+          "sum": 15,
+          "span": 6,
+          "models": {
+            "legacy": -7.2541,
+            "markov": -5.8341,
+            "bayes": -6.3954,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 20,
+          "number": "842",
+          "score": -5.622507,
+          "sum": 14,
+          "span": 6,
+          "models": {
+            "legacy": -7.0456,
+            "markov": -6.4192,
+            "bayes": -6.4605,
+            "shape": -4.1842
+          }
+        }
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "number": "823",
+          "score": -5.186329,
+          "sum": 13,
+          "span": 6,
+          "models": {
+            "legacy": -6.662,
+            "markov": -5.8341,
+            "bayes": -5.953,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 2,
+          "number": "140",
+          "score": -5.854692,
+          "sum": 5,
+          "span": 4,
+          "models": {
+            "legacy": -10.1368,
+            "markov": -5.4386,
+            "bayes": -6.2129,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 3,
+          "number": "163",
+          "score": -5.566035,
+          "sum": 10,
+          "span": 5,
+          "models": {
+            "legacy": -8.4306,
+            "markov": -6.2918,
+            "bayes": -5.6458,
+            "shape": -4.0001
+          }
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    },
+    "pls": {
+      "name": "中国体育彩票 排列三",
+      "source": "https://touch.17500.cn/award/history/lotid/pl3.html",
+      "history_count": 220,
+      "latest_issue": "2026337",
+      "latest_date": "2026-12-17",
+      "latest_number": "148",
+      "weights": {
+        "frequency": 0.3,
+        "recency": 0.24,
+        "omission": 0.32,
+        "transition": 0.14
+      },
+      "model_weights": {
+        "legacy": 0.1608,
+        "markov": 0.2159,
+        "bayes": 0.2162,
+        "shape": 0.4071
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 12.4,
+        "sum_last": 13,
+        "span_avg": 5.07,
+        "span_last": 7,
+        "most_common_odd_count": 2,
+        "most_common_big_count": 1,
+        "hot_sum_tails": [
+          [
+            1,
+            6
+          ],
+          [
+            6,
+            6
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "337",
+        "draw_number": "337",
+        "machine_number": "571",
+        "test_number": "551",
+        "focus_number": "346"
+      },
+      "expert_signals": {},
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "263",
+          "score": -5.402719,
+          "sum": 11,
+          "span": 4,
+          "models": {
+            "legacy": -6.6152,
+            "markov": -6.1697,
+            "bayes": -6.6688,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 2,
+          "number": "383",
+          "score": -5.478587,
+          "sum": 14,
+          "span": 5,
+          "models": {
+            "legacy": -7.7621,
+            "markov": -4.4557,
+            "bayes": -6.8139,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 3,
+          "number": "272",
+          "score": -5.905678,
+          "sum": 11,
+          "span": 5,
+          "models": {
+            "legacy": -7.2046,
+            "markov": -7.6797,
+            "bayes": -5.9844,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 4,
+          "number": "514",
+          "score": -5.443966,
+          "sum": 10,
+          "span": 4,
+          "models": {
+            "legacy": -7.9127,
+            "markov": -5.635,
+            "bayes": -6.6817,
+            "shape": -3.7102
+          }
+        },
+        {
+          "rank": 5,
+          "number": "583",
+          "score": -5.455372,
+          "sum": 16,
+          "span": 5,
+          "models": {
+            "legacy": -7.8726,
+            "markov": -5.3046,
+            "bayes": -6.5484,
+            "shape": -4.0001
+          }
+        },
+        {
+          "rank": 6,
+          "number": "283",
+          "score": -5.47426,
+          "sum": 13,
+          "span": 6,
+          "models": {
+            "legacy": -7.5812,
+            "markov": -5.3046,
+            "bayes": -6.5058,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 7,
+          "number": "273",
+          "score": -5.478812,
+          "sum": 12,
+          "span": 5,
+          "models": {
+            "legacy": -6.7641,
+            "markov": -6.1697,
+            "bayes": -6.2708,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 8,
+          "number": "361",
+          "score": -5.487773,
+          "sum": 10,
+          "span": 5,
+          "models": {
+            "legacy": -7.0302,
+            "markov": -5.9178,
+            "bayes": -7.2583,
+            "shape": -3.7102
+          }
+        },
+        {
+          "rank": 9,
+          "number": "384",
+          "score": -5.519621,
+          "sum": 15,
+          "span": 5,
+          "models": {
+            "legacy": -8.223,
+            "markov": -4.4557,
+            "bayes": -7.0861,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 10,
+          "number": "373",
+          "score": -5.568133,
+          "sum": 13,
+          "span": 4,
+          "models": {
+            "legacy": -7.4735,
+            "markov": -5.3208,
+            "bayes": -6.5788,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 11,
+          "number": "813",
+          "score": -5.589854,
+          "sum": 12,
+          "span": 7,
+          "models": {
+            "legacy": -8.0044,
+            "markov": -5.1945,
+            "bayes": -6.8357,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 12,
+          "number": "362",
+          "score": -5.609027,
+          "sum": 11,
+          "span": 4,
+          "models": {
+            "legacy": -6.9814,
+            "markov": -6.8308,
+            "bayes": -6.6905,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 13,
+          "number": "316",
+          "score": -5.617616,
+          "sum": 10,
+          "span": 5,
+          "models": {
+            "legacy": -7.4828,
+            "markov": -6.2961,
+            "bayes": -7.1445,
+            "shape": -3.7102
+          }
+        },
+        {
+          "rank": 14,
+          "number": "363",
+          "score": -5.620948,
+          "sum": 12,
+          "span": 3,
+          "models": {
+            "legacy": -7.2668,
+            "markov": -5.3208,
+            "bayes": -6.9769,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 15,
+          "number": "253",
+          "score": -5.622275,
+          "sum": 10,
+          "span": 3,
+          "models": {
+            "legacy": -7.6652,
+            "markov": -5.9581,
+            "bayes": -6.4754,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 16,
+          "number": "163",
+          "score": -5.629642,
+          "sum": 10,
+          "span": 5,
+          "models": {
+            "legacy": -7.0881,
+            "markov": -6.976,
+            "bayes": -6.8148,
+            "shape": -3.7102
+          }
+        },
+        {
+          "rank": 17,
+          "number": "483",
+          "score": -5.636927,
+          "sum": 15,
+          "span": 5,
+          "models": {
+            "legacy": -8.1547,
+            "markov": -5.3046,
+            "bayes": -6.8317,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 18,
+          "number": "381",
+          "score": -5.637629,
+          "sum": 12,
+          "span": 7,
+          "models": {
+            "legacy": -8.1428,
+            "markov": -5.0527,
+            "bayes": -7.0953,
+            "shape": -4.1842
+          }
+        },
+        {
+          "rank": 19,
+          "number": "513",
+          "score": -5.645344,
+          "sum": 9,
+          "span": 4,
+          "models": {
+            "legacy": -7.7594,
+            "markov": -5.635,
+            "bayes": -6.4095,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 20,
+          "number": "853",
+          "score": -5.646295,
+          "sum": 16,
+          "span": 5,
+          "models": {
+            "legacy": -8.2419,
+            "markov": -5.5176,
+            "bayes": -6.9442,
+            "shape": -4.0001
+          }
+        }
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "number": "263",
+          "score": -5.402719,
+          "sum": 11,
+          "span": 4,
+          "models": {
+            "legacy": -6.6152,
+            "markov": -6.1697,
+            "bayes": -6.6688,
+            "shape": -3.8447
+          }
+        },
+        {
+          "rank": 2,
+          "number": "383",
+          "score": -5.478587,
+          "sum": 14,
+          "span": 5,
+          "models": {
+            "legacy": -7.7621,
+            "markov": -4.4557,
+            "bayes": -6.8139,
+            "shape": -4.41
+          }
+        },
+        {
+          "rank": 3,
+          "number": "272",
+          "score": -5.905678,
+          "sum": 11,
+          "span": 5,
+          "models": {
+            "legacy": -7.2046,
+            "markov": -7.6797,
+            "bayes": -5.9844,
+            "shape": -4.41
+          }
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    },
+    "plw": {
+      "name": "中国体育彩票 排列五",
+      "source": "https://touch.17500.cn/award/history/lotid/pl5.html",
+      "history_count": 220,
+      "latest_issue": "2026337",
+      "latest_date": "2026-12-17",
+      "latest_number": "14894",
+      "weights": {
+        "frequency": 0.3,
+        "recency": 0.24,
+        "omission": 0.18,
+        "transition": 0.28
+      },
+      "model_weights": {
+        "legacy": 0.1601,
+        "markov": 0.1929,
+        "bayes": 0.193,
+        "shape": 0.4539
+      },
+      "trend_summary": {
+        "recent_window": 30,
+        "sum_avg": 21.87,
+        "sum_last": 26,
+        "span_avg": 7.1,
+        "span_last": 8,
+        "most_common_odd_count": 3,
+        "most_common_big_count": 3,
+        "hot_sum_tails": [
+          [
+            2,
+            6
+          ],
+          [
+            5,
+            4
+          ],
+          [
+            8,
+            4
+          ]
+        ]
+      },
+      "pre_draw_signals": {
+        "source": "https://www.17500.cn/",
+        "issue_hint": "337",
+        "machine_number": "57133",
+        "test_number": "55133",
+        "focus_number": "34633"
+      },
+      "expert_signals": {
+        "source_names": [
+          "17500 排列五专家杀码"
+        ],
+        "source_urls": [
+          "https://www.17500.cn/search/?wd=%E6%8E%92%E5%88%97%E4%BA%94%20%E6%9D%80%E4%B8%80%E7%A0%81"
+        ],
+        "banker_digits": [],
+        "hot_digits": [],
+        "kill_digits": [],
+        "sum_ranges": [],
+        "span_values": [],
+        "snippets": [
+          "字谜 学习彩票 彩皇网 足球 福彩3D 双色球 快乐8 七乐彩 排列3 排列5 大乐透 7星彩 全国彩票 六省联销 福彩15选5 东方6+1 上海 上海15选5 上",
+          "字谜 图谜 条件 廊坊鸿运 949499 2.00元 阿郎赫赫哩呐 爱心角落 白鱼舟 铂金彩D 彩多星 重庆陈哥 潮人永恒22 大光光 带子入朝 福娃债主 奉旨拿奖",
+          "和值预测 和尾预测 跨度预测 胆码预测 定位分析 号码预测 投注技巧 推荐 专家杀号 机选 选号 于海滨杀码 钱王点评 詹天佑点评 开奖号 胆拖 复式玩法 开奖信息"
+        ],
+        "weight": 0.1454
+      },
+      "candidates": [
+        {
+          "rank": 1,
+          "number": "38343",
+          "score": -7.422729,
+          "sum": 21,
+          "span": 5,
+          "models": {
+            "legacy": -10.7795,
+            "markov": -8.0181,
+            "bayes": -10.7609,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 2,
+          "number": "38323",
+          "score": -7.460164,
+          "sum": 19,
+          "span": 6,
+          "models": {
+            "legacy": -10.8481,
+            "markov": -7.5995,
+            "bayes": -11.3163,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 3,
+          "number": "57243",
+          "score": -7.842875,
+          "sum": 21,
+          "span": 5,
+          "models": {
+            "legacy": -10.4676,
+            "markov": -11.2421,
+            "bayes": -9.9741,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 4,
+          "number": "86323",
+          "score": -7.498001,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -10.4108,
+            "markov": -8.8729,
+            "bayes": -11.6401,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 5,
+          "number": "81343",
+          "score": -7.500171,
+          "sum": 19,
+          "span": 7,
+          "models": {
+            "legacy": -10.3468,
+            "markov": -8.7569,
+            "bayes": -10.7827,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 6,
+          "number": "81328",
+          "score": -7.511891,
+          "sum": 22,
+          "span": 7,
+          "models": {
+            "legacy": -11.3278,
+            "markov": -8.6305,
+            "bayes": -11.1936,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 7,
+          "number": "36328",
+          "score": -7.526376,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -11.096,
+            "markov": -8.7568,
+            "bayes": -11.3348,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 8,
+          "number": "51448",
+          "score": -7.528257,
+          "sum": 22,
+          "span": 7,
+          "models": {
+            "legacy": -11.2501,
+            "markov": -9.4897,
+            "bayes": -10.4842,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 9,
+          "number": "31348",
+          "score": -7.529636,
+          "sum": 19,
+          "span": 7,
+          "models": {
+            "legacy": -11.0387,
+            "markov": -8.6408,
+            "bayes": -10.4775,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 10,
+          "number": "27328",
+          "score": -7.55991,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -11.1338,
+            "markov": -9.6057,
+            "bayes": -10.6287,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 11,
+          "number": "28723",
+          "score": -7.564049,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -11.1148,
+            "markov": -9.4011,
+            "bayes": -10.8704,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 12,
+          "number": "88123",
+          "score": -7.566638,
+          "sum": 22,
+          "span": 7,
+          "models": {
+            "legacy": -11.0197,
+            "markov": -8.6049,
+            "bayes": -11.7585,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 13,
+          "number": "28363",
+          "score": -7.57194,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -10.8879,
+            "markov": -9.3928,
+            "bayes": -11.1079,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 14,
+          "number": "28423",
+          "score": -7.579376,
+          "sum": 19,
+          "span": 6,
+          "models": {
+            "legacy": -11.307,
+            "markov": -8.4484,
+            "bayes": -11.2805,
+            "shape": -4.3215
+          }
+        },
+        {
+          "rank": 15,
+          "number": "58123",
+          "score": -7.587486,
+          "sum": 19,
+          "span": 7,
+          "models": {
+            "legacy": -10.5758,
+            "markov": -9.0454,
+            "bayes": -11.3324,
+            "shape": -4.3215
+          }
+        },
+        {
+          "rank": 16,
+          "number": "38128",
+          "score": -7.590657,
+          "sum": 22,
+          "span": 7,
+          "models": {
+            "legacy": -11.6776,
+            "markov": -8.4888,
+            "bayes": -11.4532,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 17,
+          "number": "58423",
+          "score": -7.592611,
+          "sum": 22,
+          "span": 6,
+          "models": {
+            "legacy": -10.6444,
+            "markov": -8.4484,
+            "bayes": -11.3231,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 18,
+          "number": "27343",
+          "score": -7.608196,
+          "sum": 19,
+          "span": 5,
+          "models": {
+            "legacy": -10.5274,
+            "markov": -9.7321,
+            "bayes": -10.2178,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 19,
+          "number": "87303",
+          "score": -7.616961,
+          "sum": 21,
+          "span": 8,
+          "models": {
+            "legacy": -10.8288,
+            "markov": -9.8173,
+            "bayes": -10.9658,
+            "shape": -4.125
+          }
+        },
+        {
+          "rank": 20,
+          "number": "88143",
+          "score": -7.621636,
+          "sum": 24,
+          "span": 7,
+          "models": {
+            "legacy": -10.9713,
+            "markov": -9.0235,
+            "bayes": -11.2031,
+            "shape": -4.3215
+          }
+        }
+      ],
+      "top3": [
+        {
+          "rank": 1,
+          "number": "38343",
+          "score": -7.422729,
+          "sum": 21,
+          "span": 5,
+          "models": {
+            "legacy": -10.7795,
+            "markov": -8.0181,
+            "bayes": -10.7609,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 2,
+          "number": "38323",
+          "score": -7.460164,
+          "sum": 19,
+          "span": 6,
+          "models": {
+            "legacy": -10.8481,
+            "markov": -7.5995,
+            "bayes": -11.3163,
+            "shape": -4.5663
+          }
+        },
+        {
+          "rank": 3,
+          "number": "57243",
+          "score": -7.842875,
+          "sum": 21,
+          "span": 5,
+          "models": {
+            "legacy": -10.4676,
+            "markov": -11.2421,
+            "bayes": -9.9741,
+            "shape": -4.5663
+          }
+        }
+      ],
+      "note": "随机开奖不可预测，本结果仅用于统计记录和复盘。"
+    }
+  }
+}
