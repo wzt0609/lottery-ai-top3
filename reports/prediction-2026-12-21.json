@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "created_at": "2026-12-21T07:42:50",
+  "created_at": "2026-12-21T10:40:44",
   "lotteries": {
     "fc3d": {
       "name": "中国福利彩票 3D",
@@ -47,8 +47,8 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "340",
-        "draw_number": "340",
-        "machine_number": "364",
+        "draw_number": "341",
+        "machine_number": "226",
         "test_number": "639",
         "focus_number": "270"
       },
@@ -105,11 +105,11 @@
         {
           "rank": 1,
           "number": "823",
-          "score": -5.318757,
+          "score": -5.309123,
           "sum": 13,
           "span": 6,
           "models": {
-            "legacy": -6.5102,
+            "legacy": -6.4519,
             "markov": -6.5278,
             "bayes": -5.9927,
             "shape": -3.8551
@@ -118,11 +118,11 @@
         {
           "rank": 2,
           "number": "333",
-          "score": -6.01735,
+          "score": -6.02966,
           "sum": 9,
           "span": 0,
           "models": {
-            "legacy": -10.3964,
+            "legacy": -10.4709,
             "markov": -5.0877,
             "bayes": -6.5987,
             "shape": -4.4241
@@ -131,11 +131,11 @@
         {
           "rank": 3,
           "number": "143",
-          "score": -6.169233,
+          "score": -6.174586,
           "sum": 8,
           "span": 3,
           "models": {
-            "legacy": -11.9986,
+            "legacy": -12.031,
             "markov": -6.1231,
             "bayes": -5.4802,
             "shape": -4.1966
@@ -143,38 +143,38 @@
         },
         {
           "rank": 4,
-          "number": "863",
-          "score": -5.395738,
-          "sum": 17,
-          "span": 5,
-          "models": {
-            "legacy": -7.3155,
-            "markov": -6.3051,
-            "bayes": -5.9517,
-            "shape": -3.8551
-          }
-        },
-        {
-          "rank": 5,
           "number": "843",
-          "score": -5.401273,
+          "score": -5.406626,
           "sum": 15,
           "span": 5,
           "models": {
-            "legacy": -6.9978,
+            "legacy": -7.0302,
             "markov": -6.1231,
             "bayes": -5.7518,
             "shape": -4.1966
           }
         },
         {
+          "rank": 5,
+          "number": "863",
+          "score": -5.408049,
+          "sum": 17,
+          "span": 5,
+          "models": {
+            "legacy": -7.39,
+            "markov": -6.3051,
+            "bayes": -5.9517,
+            "shape": -3.8551
+          }
+        },
+        {
           "rank": 6,
           "number": "943",
-          "score": -5.421266,
+          "score": -5.426618,
           "sum": 16,
           "span": 6,
           "models": {
-            "legacy": -7.2787,
+            "legacy": -7.3111,
             "markov": -5.9004,
             "bayes": -5.8491,
             "shape": -4.1966
@@ -183,11 +183,11 @@
         {
           "rank": 7,
           "number": "923",
-          "score": -5.459764,
+          "score": -5.45013,
           "sum": 14,
           "span": 7,
           "models": {
-            "legacy": -6.6795,
+            "legacy": -6.6211,
             "markov": -6.3051,
             "bayes": -6.0901,
             "shape": -4.1966
@@ -196,11 +196,11 @@
         {
           "rank": 8,
           "number": "803",
-          "score": -5.477527,
+          "score": -5.480203,
           "sum": 11,
           "span": 8,
           "models": {
-            "legacy": -7.2724,
+            "legacy": -7.2886,
             "markov": -6.1231,
             "bayes": -5.896,
             "shape": -4.1966
@@ -209,11 +209,11 @@
         {
           "rank": 9,
           "number": "903",
-          "score": -5.482051,
+          "score": -5.484727,
           "sum": 12,
           "span": 9,
           "models": {
-            "legacy": -7.4596,
+            "legacy": -7.4758,
             "markov": -5.9004,
             "bayes": -5.9934,
             "shape": -4.1966
@@ -222,11 +222,11 @@
         {
           "rank": 10,
           "number": "382",
-          "score": -5.541693,
+          "score": -5.551327,
           "sum": 13,
           "span": 6,
           "models": {
-            "legacy": -6.1318,
+            "legacy": -6.1901,
             "markov": -7.24,
             "bayes": -6.6198,
             "shape": -3.8551
@@ -234,32 +234,6 @@
         },
         {
           "rank": 11,
-          "number": "363",
-          "score": -5.570138,
-          "sum": 12,
-          "span": 3,
-          "models": {
-            "legacy": -7.902,
-            "markov": -5.4639,
-            "bayes": -6.0619,
-            "shape": -4.4241
-          }
-        },
-        {
-          "rank": 12,
-          "number": "383",
-          "score": -5.57774,
-          "sum": 14,
-          "span": 5,
-          "models": {
-            "legacy": -6.8672,
-            "markov": -6.3775,
-            "bayes": -5.9905,
-            "shape": -4.4241
-          }
-        },
-        {
-          "rank": 13,
           "number": "832",
           "score": -5.586938,
           "sum": 13,
@@ -272,13 +246,39 @@
           }
         },
         {
+          "rank": 12,
+          "number": "383",
+          "score": -5.59005,
+          "sum": 14,
+          "span": 5,
+          "models": {
+            "legacy": -6.9417,
+            "markov": -6.3775,
+            "bayes": -5.9905,
+            "shape": -4.4241
+          }
+        },
+        {
+          "rank": 13,
+          "number": "363",
+          "score": -5.592084,
+          "sum": 12,
+          "span": 3,
+          "models": {
+            "legacy": -8.0348,
+            "markov": -5.4639,
+            "bayes": -6.0619,
+            "shape": -4.4241
+          }
+        },
+        {
           "rank": 14,
           "number": "840",
-          "score": -5.589767,
+          "score": -5.592444,
           "sum": 12,
           "span": 8,
           "models": {
-            "legacy": -7.7023,
+            "legacy": -7.7185,
             "markov": -6.2636,
             "bayes": -6.3025,
             "shape": -4.0114
@@ -287,11 +287,11 @@
         {
           "rank": 15,
           "number": "346",
-          "score": -5.598631,
+          "score": -5.603983,
           "sum": 13,
           "span": 3,
           "models": {
-            "legacy": -8.1066,
+            "legacy": -8.139,
             "markov": -6.1444,
             "bayes": -6.1501,
             "shape": -4.0114
@@ -300,11 +300,11 @@
         {
           "rank": 16,
           "number": "743",
-          "score": -5.608857,
+          "score": -5.61421,
           "sum": 14,
           "span": 4,
           "models": {
-            "legacy": -8.2368,
+            "legacy": -8.2692,
             "markov": -5.9004,
             "bayes": -5.9859,
             "shape": -4.1966
@@ -313,11 +313,11 @@
         {
           "rank": 17,
           "number": "833",
-          "score": -5.622985,
+          "score": -5.625661,
           "sum": 14,
           "span": 5,
           "models": {
-            "legacy": -7.0717,
+            "legacy": -7.0879,
             "markov": -5.9289,
             "bayes": -6.4885,
             "shape": -4.4241
@@ -326,11 +326,11 @@
         {
           "rank": 18,
           "number": "703",
-          "score": -5.623772,
+          "score": -5.626449,
           "sum": 10,
           "span": 7,
           "models": {
-            "legacy": -8.1401,
+            "legacy": -8.1563,
             "markov": -5.9004,
             "bayes": -6.1302,
             "shape": -4.1966
@@ -339,11 +339,11 @@
         {
           "rank": 19,
           "number": "845",
-          "score": -5.643684,
+          "score": -5.64636,
           "sum": 17,
           "span": 4,
           "models": {
-            "legacy": -7.6754,
+            "legacy": -7.6916,
             "markov": -6.9855,
             "bayes": -6.1576,
             "shape": -3.8551
@@ -352,11 +352,11 @@
         {
           "rank": 20,
           "number": "940",
-          "score": -5.65615,
+          "score": -5.658826,
           "sum": 13,
           "span": 9,
           "models": {
-            "legacy": -7.806,
+            "legacy": -7.8222,
             "markov": -6.0409,
             "bayes": -6.3998,
             "shape": -4.1966
@@ -367,11 +367,11 @@
         {
           "rank": 1,
           "number": "823",
-          "score": -5.318757,
+          "score": -5.309123,
           "sum": 13,
           "span": 6,
           "models": {
-            "legacy": -6.5102,
+            "legacy": -6.4519,
             "markov": -6.5278,
             "bayes": -5.9927,
             "shape": -3.8551
@@ -380,11 +380,11 @@
         {
           "rank": 2,
           "number": "333",
-          "score": -6.01735,
+          "score": -6.02966,
           "sum": 9,
           "span": 0,
           "models": {
-            "legacy": -10.3964,
+            "legacy": -10.4709,
             "markov": -5.0877,
             "bayes": -6.5987,
             "shape": -4.4241
@@ -393,11 +393,11 @@
         {
           "rank": 3,
           "number": "143",
-          "score": -6.169233,
+          "score": -6.174586,
           "sum": 8,
           "span": 3,
           "models": {
-            "legacy": -11.9986,
+            "legacy": -12.031,
             "markov": -6.1231,
             "bayes": -5.4802,
             "shape": -4.1966
@@ -451,8 +451,8 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "340",
-        "draw_number": "340",
-        "machine_number": "364",
+        "draw_number": "341",
+        "machine_number": "226",
         "test_number": "639",
         "focus_number": "270"
       },
@@ -461,11 +461,11 @@
         {
           "rank": 1,
           "number": "952",
-          "score": -5.253452,
+          "score": -5.250759,
           "sum": 16,
           "span": 7,
           "models": {
-            "legacy": -7.0961,
+            "legacy": -7.0799,
             "markov": -5.4148,
             "bayes": -6.0943,
             "shape": -3.9886
@@ -474,11 +474,11 @@
         {
           "rank": 2,
           "number": "252",
-          "score": -5.652623,
+          "score": -5.640238,
           "sum": 9,
           "span": 3,
           "models": {
-            "legacy": -8.3204,
+            "legacy": -8.2459,
             "markov": -5.567,
             "bayes": -6.0781,
             "shape": -4.3956
@@ -487,11 +487,11 @@
         {
           "rank": 3,
           "number": "163",
-          "score": -5.516612,
+          "score": -5.528997,
           "sum": 10,
           "span": 5,
           "models": {
-            "legacy": -6.9156,
+            "legacy": -6.9901,
             "markov": -6.7028,
             "bayes": -6.7492,
             "shape": -3.7002
@@ -500,11 +500,11 @@
         {
           "rank": 4,
           "number": "912",
-          "score": -5.264002,
+          "score": -5.26131,
           "sum": 12,
           "span": 8,
           "models": {
-            "legacy": -7.105,
+            "legacy": -7.0888,
             "markov": -5.4148,
             "bayes": -6.1371,
             "shape": -3.9886
@@ -513,11 +513,11 @@
         {
           "rank": 5,
           "number": "962",
-          "score": -5.330143,
+          "score": -5.337143,
           "sum": 17,
           "span": 7,
           "models": {
-            "legacy": -6.9477,
+            "legacy": -6.9898,
             "markov": -5.4148,
             "bayes": -6.2185,
             "shape": -4.1715
@@ -526,11 +526,11 @@
         {
           "rank": 6,
           "number": "162",
-          "score": -5.379951,
+          "score": -5.386952,
           "sum": 9,
           "span": 5,
           "models": {
-            "legacy": -7.071,
+            "legacy": -7.1131,
             "markov": -6.0787,
             "bayes": -6.3468,
             "shape": -3.834
@@ -539,11 +539,11 @@
         {
           "rank": 7,
           "number": "362",
-          "score": -5.401976,
+          "score": -5.421362,
           "sum": 11,
           "span": 4,
           "models": {
-            "legacy": -6.9965,
+            "legacy": -7.1131,
             "markov": -6.0787,
             "bayes": -6.5091,
             "shape": -3.834
@@ -552,11 +552,11 @@
         {
           "rank": 8,
           "number": "262",
-          "score": -5.425647,
+          "score": -5.422955,
           "sum": 10,
           "span": 4,
           "models": {
-            "legacy": -7.3491,
+            "legacy": -7.3329,
             "markov": -5.567,
             "bayes": -6.2023,
             "shape": -4.1715
@@ -591,11 +591,11 @@
         {
           "rank": 11,
           "number": "972",
-          "score": -5.466906,
+          "score": -5.464214,
           "sum": 18,
           "span": 7,
           "models": {
-            "legacy": -7.2973,
+            "legacy": -7.2811,
             "markov": -5.8611,
             "bayes": -6.1441,
             "shape": -4.1715
@@ -617,11 +617,11 @@
         {
           "rank": 13,
           "number": "812",
-          "score": -5.521288,
+          "score": -5.518595,
           "sum": 11,
           "span": 7,
           "models": {
-            "legacy": -7.5086,
+            "legacy": -7.4924,
             "markov": -6.0787,
             "bayes": -6.3714,
             "shape": -3.9886
@@ -629,93 +629,93 @@
         },
         {
           "rank": 14,
-          "number": "943",
-          "score": -5.56673,
-          "sum": 16,
-          "span": 6,
-          "models": {
-            "legacy": -7.3762,
-            "markov": -6.2372,
-            "bayes": -6.5312,
-            "shape": -3.9886
-          }
-        },
-        {
-          "rank": 15,
-          "number": "963",
-          "score": -5.572525,
-          "sum": 18,
-          "span": 6,
-          "models": {
-            "legacy": -7.0981,
-            "markov": -6.0388,
-            "bayes": -6.6208,
-            "shape": -4.1715
-          }
-        },
-        {
-          "rank": 16,
           "number": "922",
-          "score": -5.575873,
+          "score": -5.563488,
           "sum": 13,
           "span": 7,
           "models": {
-            "legacy": -7.6101,
+            "legacy": -7.5356,
             "markov": -5.6132,
             "bayes": -6.2267,
             "shape": -4.3956
           }
         },
         {
-          "rank": 17,
+          "rank": 15,
+          "number": "943",
+          "score": -5.572115,
+          "sum": 16,
+          "span": 6,
+          "models": {
+            "legacy": -7.4086,
+            "markov": -6.2372,
+            "bayes": -6.5312,
+            "shape": -3.9886
+          }
+        },
+        {
+          "rank": 16,
           "number": "260",
-          "score": -5.583567,
+          "score": -5.580875,
           "sum": 8,
           "span": 6,
           "models": {
-            "legacy": -8.0928,
+            "legacy": -8.0766,
             "markov": -5.9629,
             "bayes": -6.3228,
             "shape": -3.9886
           }
         },
         {
-          "rank": 18,
-          "number": "960",
-          "score": -5.586888,
-          "sum": 15,
-          "span": 9,
+          "rank": 17,
+          "number": "963",
+          "score": -5.58491,
+          "sum": 18,
+          "span": 6,
           "models": {
-            "legacy": -7.8346,
-            "markov": -5.8107,
-            "bayes": -6.3389,
+            "legacy": -7.1726,
+            "markov": -6.0388,
+            "bayes": -6.6208,
             "shape": -4.1715
           }
         },
         {
-          "rank": 19,
+          "rank": 18,
           "number": "862",
-          "score": -5.588449,
+          "score": -5.595449,
           "sum": 16,
           "span": 6,
           "models": {
-            "legacy": -7.3575,
+            "legacy": -7.3996,
             "markov": -6.0787,
             "bayes": -6.4528,
             "shape": -4.1715
           }
         },
         {
-          "rank": 20,
-          "number": "950",
-          "score": -5.599338,
-          "sum": 14,
+          "rank": 19,
+          "number": "960",
+          "score": -5.596581,
+          "sum": 15,
           "span": 9,
           "models": {
-            "legacy": -8.068,
+            "legacy": -7.8929,
             "markov": -5.8107,
-            "bayes": -6.2148,
+            "bayes": -6.3389,
             "shape": -4.1715
+          }
+        },
+        {
+          "rank": 20,
+          "number": "272",
+          "score": -5.597407,
+          "sum": 11,
+          "span": 5,
+          "models": {
+            "legacy": -7.3564,
+            "markov": -6.0133,
+            "bayes": -6.1279,
+            "shape": -4.3956
           }
         }
       ],
@@ -723,11 +723,11 @@
         {
           "rank": 1,
           "number": "952",
-          "score": -5.253452,
+          "score": -5.250759,
           "sum": 16,
           "span": 7,
           "models": {
-            "legacy": -7.0961,
+            "legacy": -7.0799,
             "markov": -5.4148,
             "bayes": -6.0943,
             "shape": -3.9886
@@ -736,11 +736,11 @@
         {
           "rank": 2,
           "number": "252",
-          "score": -5.652623,
+          "score": -5.640238,
           "sum": 9,
           "span": 3,
           "models": {
-            "legacy": -8.3204,
+            "legacy": -8.2459,
             "markov": -5.567,
             "bayes": -6.0781,
             "shape": -4.3956
@@ -749,11 +749,11 @@
         {
           "rank": 3,
           "number": "163",
-          "score": -5.516612,
+          "score": -5.528997,
           "sum": 10,
           "span": 5,
           "models": {
-            "legacy": -6.9156,
+            "legacy": -6.9901,
             "markov": -6.7028,
             "bayes": -6.7492,
             "shape": -3.7002
@@ -807,7 +807,7 @@
       "pre_draw_signals": {
         "source": "https://www.17500.cn/",
         "issue_hint": "340",
-        "machine_number": "36434",
+        "machine_number": "22634",
         "test_number": "63934",
         "focus_number": "27034"
       },
@@ -834,11 +834,11 @@
         {
           "rank": 1,
           "number": "96223",
-          "score": -7.166606,
+          "score": -7.173576,
           "sum": 22,
           "span": 7,
           "models": {
-            "legacy": -9.3256,
+            "legacy": -9.3677,
             "markov": -8.7942,
             "bayes": -10.9882,
             "shape": -4.1345
@@ -847,11 +847,11 @@
         {
           "rank": 2,
           "number": "96220",
-          "score": -7.482477,
+          "score": -7.489447,
           "sum": 19,
           "span": 9,
           "models": {
-            "legacy": -10.7381,
+            "legacy": -10.7802,
             "markov": -8.5152,
             "bayes": -11.2241,
             "shape": -4.3319
@@ -860,11 +860,11 @@
         {
           "rank": 3,
           "number": "95247",
-          "score": -7.647212,
+          "score": -7.644531,
           "sum": 27,
           "span": 7,
           "models": {
-            "legacy": -10.8684,
+            "legacy": -10.8522,
             "markov": -10.0878,
             "bayes": -9.8148,
             "shape": -4.5781
@@ -873,11 +873,11 @@
         {
           "rank": 4,
           "number": "91243",
-          "score": -7.380558,
+          "score": -7.377877,
           "sum": 19,
           "span": 8,
           "models": {
-            "legacy": -9.4676,
+            "legacy": -9.4514,
             "markov": -9.3656,
             "bayes": -10.3521,
             "shape": -4.5781
@@ -885,19 +885,6 @@
         },
         {
           "rank": 5,
-          "number": "96343",
-          "score": -7.446922,
-          "sum": 25,
-          "span": 6,
-          "models": {
-            "legacy": -9.2852,
-            "markov": -9.9896,
-            "bayes": -10.8358,
-            "shape": -4.3319
-          }
-        },
-        {
-          "rank": 6,
           "number": "95043",
           "score": -7.447693,
           "sum": 21,
@@ -910,13 +897,26 @@
           }
         },
         {
+          "rank": 6,
+          "number": "96343",
+          "score": -7.456573,
+          "sum": 25,
+          "span": 6,
+          "models": {
+            "legacy": -9.3435,
+            "markov": -9.9896,
+            "bayes": -10.8358,
+            "shape": -4.3319
+          }
+        },
+        {
           "rank": 7,
           "number": "91227",
-          "score": -7.470379,
+          "score": -7.467699,
           "sum": 21,
           "span": 8,
           "models": {
-            "legacy": -10.9948,
+            "legacy": -10.9786,
             "markov": -9.5164,
             "bayes": -10.4123,
             "shape": -4.1345
@@ -925,11 +925,11 @@
         {
           "rank": 8,
           "number": "92263",
-          "score": -7.483653,
+          "score": -7.471321,
           "sum": 22,
           "span": 7,
           "models": {
-            "legacy": -10.2419,
+            "legacy": -10.1674,
             "markov": -9.5641,
             "bayes": -11.095,
             "shape": -4.1345
@@ -938,11 +938,11 @@
         {
           "rank": 9,
           "number": "95226",
-          "score": -7.499394,
+          "score": -7.496713,
           "sum": 24,
           "span": 7,
           "models": {
-            "legacy": -10.6926,
+            "legacy": -10.6764,
             "markov": -9.2141,
             "bayes": -11.1331,
             "shape": -4.1345
@@ -951,11 +951,11 @@
         {
           "rank": 10,
           "number": "95203",
-          "score": -7.519564,
+          "score": -7.516883,
           "sum": 19,
           "span": 9,
           "models": {
-            "legacy": -10.5238,
+            "legacy": -10.5076,
             "markov": -9.9144,
             "bayes": -10.688,
             "shape": -4.1345
@@ -964,11 +964,11 @@
         {
           "rank": 11,
           "number": "91270",
-          "score": -7.52487,
+          "score": -7.522189,
           "sum": 19,
           "span": 9,
           "models": {
-            "legacy": -10.7717,
+            "legacy": -10.7555,
             "markov": -9.3238,
             "bayes": -11.089,
             "shape": -4.1345
@@ -976,28 +976,28 @@
         },
         {
           "rank": 12,
-          "number": "26243",
-          "score": -7.562648,
-          "sum": 17,
-          "span": 4,
+          "number": "25249",
+          "score": -7.551579,
+          "sum": 22,
+          "span": 7,
           "models": {
-            "legacy": -10.9998,
-            "markov": -9.5178,
-            "bayes": -10.4173,
-            "shape": -4.3319
+            "legacy": -11.1995,
+            "markov": -10.24,
+            "bayes": -9.9397,
+            "shape": -4.1345
           }
         },
         {
           "rank": 13,
-          "number": "25249",
-          "score": -7.563911,
-          "sum": 22,
-          "span": 7,
+          "number": "26243",
+          "score": -7.559967,
+          "sum": 17,
+          "span": 4,
           "models": {
-            "legacy": -11.2741,
-            "markov": -10.24,
-            "bayes": -9.9397,
-            "shape": -4.1345
+            "legacy": -10.9836,
+            "markov": -9.5178,
+            "bayes": -10.4173,
+            "shape": -4.3319
           }
         },
         {
@@ -1016,11 +1016,11 @@
         {
           "rank": 15,
           "number": "95270",
-          "score": -7.584998,
+          "score": -7.582317,
           "sum": 23,
           "span": 9,
           "models": {
-            "legacy": -10.6387,
+            "legacy": -10.6225,
             "markov": -9.3238,
             "bayes": -11.0462,
             "shape": -4.3319
@@ -1042,11 +1042,11 @@
         {
           "rank": 17,
           "number": "95320",
-          "score": -7.589734,
+          "score": -7.587053,
           "sum": 19,
           "span": 9,
           "models": {
-            "legacy": -10.9026,
+            "legacy": -10.8864,
             "markov": -9.1393,
             "bayes": -11.5023,
             "shape": -4.1345
@@ -1055,11 +1055,11 @@
         {
           "rank": 18,
           "number": "86243",
-          "score": -7.590825,
+          "score": -7.597795,
           "sum": 23,
           "span": 6,
           "models": {
-            "legacy": -9.621,
+            "legacy": -9.6631,
             "markov": -10.0296,
             "bayes": -10.6678,
             "shape": -4.5781
@@ -1068,11 +1068,11 @@
         {
           "rank": 19,
           "number": "96040",
-          "score": -7.593784,
+          "score": -7.603435,
           "sum": 19,
           "span": 9,
           "models": {
-            "legacy": -10.8032,
+            "legacy": -10.8615,
             "markov": -9.4826,
             "bayes": -10.7899,
             "shape": -4.3319
@@ -1081,11 +1081,11 @@
         {
           "rank": 20,
           "number": "87223",
-          "score": -7.608341,
+          "score": -7.60566,
           "sum": 22,
           "span": 6,
           "models": {
-            "legacy": -10.5466,
+            "legacy": -10.5304,
             "markov": -9.9045,
             "bayes": -11.1481,
             "shape": -4.1345
@@ -1096,24 +1096,24 @@
         {
           "rank": 3,
           "number": "95247",
-          "score": -7.647212,
+          "score": -7.644531,
           "sum": 27,
           "span": 7,
           "models": {
-            "legacy": -10.8684,
+            "legacy": -10.8522,
             "markov": -10.0878,
             "bayes": -9.8148,
             "shape": -4.5781
           }
         },
         {
-          "rank": 13,
+          "rank": 12,
           "number": "25249",
-          "score": -7.563911,
+          "score": -7.551579,
           "sum": 22,
           "span": 7,
           "models": {
-            "legacy": -11.2741,
+            "legacy": -11.1995,
             "markov": -10.24,
             "bayes": -9.9397,
             "shape": -4.1345
@@ -1122,11 +1122,11 @@
         {
           "rank": 1,
           "number": "96223",
-          "score": -7.166606,
+          "score": -7.173576,
           "sum": 22,
           "span": 7,
           "models": {
-            "legacy": -9.3256,
+            "legacy": -9.3677,
             "markov": -8.7942,
             "bayes": -10.9882,
             "shape": -4.1345
