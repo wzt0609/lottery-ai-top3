@@ -16,17 +16,17 @@
   "weights": {
     "frequency": 0.3,
     "recency": 0.24,
-    "omission": 0.18,
-    "transition": 0.28
+    "omission": 0.32,
+    "transition": 0.14
   },
   "model_weights": {
-    "legacy": 0.246,
-    "markov": 0.2405,
-    "bayes": 0.2383,
-    "shape": 0.2752
+    "legacy": 0.2377,
+    "markov": 0.2441,
+    "bayes": 0.2421,
+    "shape": 0.276
   },
   "signal_weight": 0.18,
-  "expert_signal_weight": 0.1479,
+  "expert_signal_weight": 0.1489,
   "expert_sources": {
     "fc3d": [
       {
